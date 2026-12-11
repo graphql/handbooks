@@ -21,9 +21,10 @@ representative, whether they occur online or offline, and whether they occur
 within community spaces or outside of community spaces.
 
 In addition to complying with these Standards of Excellence, GraphQL Ambassadors
-are also required to comply with the GraphQL Code of Conduct and the Linux
-Foundation Events Code of Conduct, and all other applicable GraphQL Foundation
-policies, rules, or guidelines.
+are also required to comply with the
+[GraphQL Code of Conduct](https://graphql.org/codeofconduct/) and the
+[Linux Foundation Events Code of Conduct](https://events.linuxfoundation.org/about/code-of-conduct/),
+and all other applicable GraphQL Foundation policies, rules, or guidelines.
 
 ## Be Kind, Welcoming, and Inclusive
 
