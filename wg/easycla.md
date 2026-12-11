@@ -1,6 +1,6 @@
 ---
 title: EasyCLA
-sidebar_position: 5
+sidebar_position: 6
 ---
 
 You need to agree to the GraphQL Contributor Licensing Agreement in order to
