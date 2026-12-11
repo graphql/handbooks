@@ -36,7 +36,7 @@ Everything else uses the same setup as regular meetings:
 - The recording is sync'd to YouTube with the other recordings.
 - The live notes Google Doc is permanent, so you can use the same one.
 - The AI meeting notes are generated as usual.
-- The calendar event is added by a TSC member when they notice it is missing.
+- The calendar event is automatically created normally within 12 hours of the agenda being merged
 
 If ad-hoc meetings become common, a `wgutils` command may be added to generate
 them automatically.
