@@ -28,9 +28,6 @@ Examples include:
 - Other user experience improvement ideas for the [graphql.org][] website and/or
   [github.com/graphql][]
 
-We are not funding work on projects outside https://github.com/graphql/ at this
-time.
-
 [tsc]: https://github.com/graphql/graphql-wg/blob/main/GraphQL-TSC.md
 [graphql.org]: https://graphql.org
 [github.com/graphql]: https://github.com/graphql
